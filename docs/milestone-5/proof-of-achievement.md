@@ -39,7 +39,7 @@ Current verified foundations:
 - [`M5-FND-002`](evidence-register.md#m5-fnd-002--m5-01-release-readiness-analysis-and-owner-decisions) records M5-01 release-readiness analysis and owner decisions.
 - [`M5-FND-003`](evidence-register.md#m5-fnd-003--m5-02-validated-release-architecture) records the validated M5-02 release architecture.
 
-These foundation entries do not by themselves prove contractual outcomes. Executed release/distribution evidence includes [`M5-EVD-002`](evidence-register.md#m5-evd-002--formal-github-0250-release-publication), verifying the initial GitHub `0.25.0` tag/release, exact source provenance, installable asset digest, and initial asset counter; WordPress.org approval/publication remains evidenced under #111/#128. The current supported public release is [`0.26.0`](https://github.com/ROCSI-eu/WordPress-NMKR-Connect/releases/tag/0.26.0), published 7 October 2026 after the bounded UI/UX handoff in #200. The M5-08 final source/release/package audit is still pending. Neither release establishes final distinct downloaders or the active-install threshold.
+These foundation entries do not by themselves prove contractual outcomes. Executed release/distribution evidence includes [`M5-EVD-002`](evidence-register.md#m5-evd-002--formal-github-0250-release-publication), verifying the initial GitHub `0.25.0` tag/release and its exact source/package provenance. The current supported public release is [`0.27.0`](https://github.com/ROCSI-eu/WordPress-NMKR-Connect/releases/tag/0.27.0), published on GitHub at `2026-11-06T20:59:14Z` and through WordPress.org SVN revision `3788784`. [`M5-EVD-009`](evidence-register.md#m5-evd-009--0270-publication-provenance-and-bounded-release-handover-review) records the exact source SHA `b22a7990f035e27ad80928d8786fc1fd14ea3077`, tree `3ddfec7a37dde265c2ce92765d0a3be8536b6c08`, GitHub package SHA-256 `06590341dabf00ef7023c65a9ffa731cb986fb1d9a49d46c0f45252b70b2e49b`, SVN publication, and 79/79 WordPress.org package payload comparison. It also records the bounded documentation review and its open findings. The final post-merge `main` SHA/tree/evidence-register snapshot remains pending. Release publication does not establish distinct downloaders or the active-install threshold.
 
 ## 2. Adoption, marketing, and community evidence
 
@@ -71,7 +71,7 @@ Synthetic tests, seeded accounts, internal team actions, or automated traffic mu
 
 ## 4. Handover and final public source evidence
 
-Final synthesis should link the completed [handover.md](handover.md) review and record:
+Final synthesis should link the bounded [handover.md](handover.md) review recorded in `M5-EVD-009`, preserve its open findings, and record:
 
 - user documentation accuracy for the released package;
 - developer/architecture documentation accuracy;
@@ -112,8 +112,8 @@ This table is a scaffolded snapshot. [traceability.md](traceability.md) remains 
 | `M5-REQ-007` | NOT STARTED | Consolidate adoption, feedback, and engagement outcomes. |
 | `M5-REQ-008` | IN PROGRESS | ROCSI Google Drive working PCR draft exists, not final or submitted; reconcile actual outcomes and reviewer-accessible final submission. |
 | `M5-REQ-009` | NOT STARTED | PCV storyboard/production plan exists; no produced, public YouTube/Vimeo video or Catalyst submission evidenced. |
-| `M5-REQ-010` | IN PROGRESS | Existing public documentation foundations exist; complete final release-accurate handover review. |
-| `M5-REQ-011` | IN PROGRESS | Initial 0.25.0 provenance is registered in `M5-EVD-002`; current 0.26.0 release is public (#200). Final close-out SHA/tree/release/package/evidence-register snapshot remains outstanding. |
+| `M5-REQ-010` | IN PROGRESS | Bounded release-specific review recorded in `M5-EVD-009`; FAQ uninstall wording discrepancy and missing distinct security-reporting route remain open, so handover is not declared complete. |
+| `M5-REQ-011` | IN PROGRESS | Public 0.27.0 GitHub/WordPress.org release provenance is verified in `M5-EVD-009` (source/tag/tree, package digest, SVN r3788784, 79/79 payload comparison). Final post-merge `main` SHA/tree and evidence-register snapshot remain outstanding. |
 | `M5-REQ-012` | NOT STARTED | Deliver and summarize initial post-launch support. |
 | `M5-REQ-013` | COMPLETE | WordPress.org approved and published `ROCSI Connector for NMKR` 0.25.0 under slug `rocsi-connector-for-nmkr`; see #111/#128. |
 | `M5-REQ-014` | NOT STARTED | Allocate/select post-launch work from genuine usage/feedback evidence. |
