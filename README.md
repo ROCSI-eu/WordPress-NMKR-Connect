@@ -10,7 +10,7 @@ The repository and Cardano Project Catalyst project retain the historical **NMKR
 
 Current public stable release: **0.27.0**.
 
-Milestones 1–4 have been delivered and approved through Catalyst reviewer sign-off. Milestone 5 is in progress.
+Milestones 1–4 have been delivered and approved through Catalyst reviewer sign-off. Milestone 5 was submitted on 28 December 2026 at 13:26 UTC (captured portal receipt) and is awaiting Catalyst review.
 
 ## Catalyst delivery status
 
@@ -22,9 +22,9 @@ NMKR Connect is supported by [Cardano Project Catalyst Fund 13](https://mileston
 | Milestone 2 | Approved | Grid, list, carousel, single-token, and single-project shortcodes; five free shortcode displays; role-based access; synchronization and engagement analytics; admin and responsive shortcode improvements; Cardano and Solana feature testing |
 | Milestone 3 | Approved | Bounded functionality, usability, performance, load, API-response, display-performance, uptime, cross-chain, and security evidence; expanded testing, user, developer, and troubleshooting documentation; Milestone 3 Proof of Achievement |
 | Milestone 4 | Approved | Security audit analysis and remediation; expanded user manuals, developer guides, FAQ, and troubleshooting content; final report, Proof of Achievement, and M4-10 provenance seal; see the [Milestone 4 audit and evidence hub](docs/milestone-4/README.md) |
-| Milestone 5 | In progress | Community outreach and adoption; reporting and close-out; maintenance and handover; WordPress Plugin Directory publication; early post-launch fixes and support |
+| Milestone 5 | Submitted — awaiting Catalyst review | Community outreach and adoption; reporting and close-out; maintenance and handover; WordPress Plugin Directory publication; early post-launch fixes and support |
 
-“Approved” means the milestone was delivered and subsequently approved through Catalyst reviewer sign-off. “In progress” means milestone delivery work is ongoing.
+“Approved” means the milestone was delivered and subsequently approved through Catalyst reviewer sign-off. “Submitted — awaiting Catalyst review” records the submission action, not reviewer approval. See [Milestone 5 close-out](docs/milestone-5/closeout.md) for evidence qualifications and remaining gates.
 
 ## Contents
 

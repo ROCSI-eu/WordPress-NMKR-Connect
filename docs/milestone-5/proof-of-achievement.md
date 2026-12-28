@@ -1,6 +1,6 @@
 # Milestone 5 proof of achievement
 
-**Status:** PRE-SUBMISSION RECONCILIATION — NOT FINAL\
+**Status:** SUBMITTED — AWAITING CATALYST REVIEW\
 **Document type:** Public final-milestone evidence synthesis scaffold
 
 This document is the dedicated Milestone 5 Proof of Achievement workspace. It complements [closeout.md](closeout.md): the close-out file remains the operational completion checklist and final gate, while this file is intended to become the concise reviewer-facing synthesis of verified Milestone 5 evidence.
@@ -9,7 +9,7 @@ Its presence is **not** evidence that Milestone 5 is complete. Do not change thi
 
 The original scaffold source baseline was `4c968ce4fe93b3d7f2ff038ac6c9d67aa012076e`, tree `3045ab00430f04fd239adc1cfe584200899bcc44`. The **interim evidence checkpoint** assessed on 2 November 2026 is merged `main` `94f7c2a82c8320a88f17bbb7a75f88ec73c82e1c`, tree `e44630954836c9662f7db9c689878157ae27c495`, including documentation [PR #211](https://github.com/ROCSI-eu/WordPress-NMKR-Connect/pull/211). This is not a final close-out source seal or evidence of completed Milestone 5 outcomes.
 
-**Current checkpoint (2026-12-28; pre-submission):** See [M5-EVD-010 through M5-EVD-012](evidence-register.md#m5-evd-010--reviewer-reports-and-project-reported-results). The four reviewer reports and PCV link are prepared; adoption/community/support thresholds are project-reported, not independently verified. Release 0.27.0 provenance and B1–B3 implementation are verified within their documented scope. Final terminal main seal, open handover findings, and Catalyst submission remain outstanding. Historical checkpoints below are retained as provenance, not current results.
+**Current checkpoint (2026-12-28; post-submission):** See [M5-EVD-013](evidence-register.md#m5-evd-013--catalyst-final-milestone-submission). Project 1300195 Milestone 5 PoA, with all four reviewer reports and PCV, was submitted at 13:26 UTC (portal minute precision); the operator-supplied receipt shows zero reviews submitted. SUBMITTED — AWAITING CATALYST REVIEW. Adoption/community/support thresholds are project-reported, not independently verified. Release 0.27.0 provenance and B1–B3 implementation remain verified within their documented scope. PR #236 merged at `6a72077da1010d46f9be763585a4eb41f38ecc14`, with post-merge CI [#52296458587](https://github.com/ROCSI-eu/WordPress-NMKR-Connect/actions/runs/52296458587) SUCCESS; that exact snapshot is the submitted evidence anchor. Post-submission integration/seal and two handover findings remain open. No Catalyst approval or funding release is claimed.
 
 ## Evidence model and boundaries
 
@@ -101,7 +101,7 @@ Catalyst submission is distinct from Catalyst reviewer approval. WordPress.org s
 
 ## Requirement disposition
 
-This table is the pre-submission evidence disposition snapshot. PARTIALLY MET denotes the verified evidence qualification, not an assertion that the reported target was missed. [traceability.md](traceability.md) remains the canonical live requirement map until final reconciliation.
+This table is the post-submission evidence disposition snapshot. PARTIALLY MET denotes the verified evidence qualification, not an assertion that the reported target was missed. [traceability.md](traceability.md) remains the canonical live requirement map until final reconciliation.
 
 | ID | Current disposition | Evidence / next proof requirement |
 | --- | --- | --- |
@@ -112,10 +112,10 @@ This table is the pre-submission evidence disposition snapshot. PARTIALLY MET de
 | `M5-REQ-005` | PARTIALLY MET | 18 distinct participants reported including >=10 at one event; attendance/dedup/Q&A not independently verified. `M5-EVD-008`, `M5-EVD-010` (captured) |
 | `M5-REQ-006` | PARTIALLY MET | six actionable distinct users reported; case-level qualification/mappings not independently verified. `M5-EVD-010` (captured); #216 qualitative intake only |
 | `M5-REQ-007` | COMPLETE | consolidated reports prepared, with reported results and explicit methodological limitations; not independent verification of those outcomes. `M5-EVD-010` (captured report contents) |
-| `M5-REQ-008` | IN PROGRESS | PCR prepared and link-reader permission checked; actual submission pending. `M5-EVD-012` |
-| `M5-REQ-009` | IN PROGRESS | 3:44 YouTube PCV link accessible without sign-in, Unlisted; Catalyst guidance and submission pending. `M5-EVD-012` |
+| `M5-REQ-008` | COMPLETE | PCR submitted 2026-12-28 13:26 UTC per captured portal receipt; link-reader permission checked; approval pending. `M5-EVD-012`, `M5-EVD-013` (captured submission) |
+| `M5-REQ-009` | AWAITING EXTERNAL | 3:44 YouTube PCV link submitted 2026-12-28 13:26 UTC per captured portal receipt; Unlisted and link-accessible; mode acceptance pending. `M5-EVD-012`, `M5-EVD-013` (captured submission) |
 | `M5-REQ-010` | PARTIALLY MET | bounded release handover reviewed; FAQ uninstall wording and distinct security-reporting route remain open. `M5-EVD-009`, `M5-EVD-011` |
-| `M5-REQ-011` | IN PROGRESS | release provenance verified; terminal post-merge main/evidence seal pending. `M5-EVD-009`, `M5-EVD-011` |
+| `M5-REQ-011` | PARTIALLY MET | release provenance verified; submitted main anchor verified; post-submission integration/seal pending. `M5-EVD-009`, `M5-EVD-011` |
 | `M5-REQ-012` | PARTIALLY MET | nine support recipients reported; case-level dated resolution records not independently verified. `M5-EVD-010` (captured) |
 | `M5-REQ-013` | COMPLETE | WordPress.org approved and published `ROCSI Connector for NMKR` 0.25.0 under slug `rocsi-connector-for-nmkr`; see #111/#128. |
 | `M5-REQ-014` | COMPLETE | B1–B3 selected and implemented following qualitative intake; B4 conditional, B5 deferred. `M5-EVD-011`, #216, PRs #221–223 |
@@ -128,24 +128,27 @@ At final reconciliation, replace lifecycle labels with the allowed final disposi
 
 ## Final provenance
 
-Record verified release and prepared reviewer references now; terminal identifiers and submission receipt only after they exist.
+The submitted evidence anchor and capture of the submission receipt are recorded; terminal post-submission identifiers remain pending.
 
 | Field | Value |
 | --- | --- |
-| Final `main` SHA | TBD |
-| Final tree | TBD |
+| Submitted `main` anchor | `6a72077da1010d46f9be763585a4eb41f38ecc14` (PR #236) |
+| Final `main` SHA | TBD — post-submission integration pending |
+| Submitted tree | `1b528947e87670b8acd77d844554b0484971ae82` |
+| Final tree | TBD — post-submission integration pending |
 | Released plugin version/tag | 0.27.0 ([tag](https://github.com/ROCSI-eu/WordPress-NMKR-Connect/tree/0.27.0)) |
 | Installable package / SHA-256 | GitHub ZIP `06590341dabf00ef7023c65a9ffa731cb986fb1d9a49d46c0f45252b70b2e49b`; M5-EVD-009 |
 | GitHub Release | [0.27.0](https://github.com/ROCSI-eu/WordPress-NMKR-Connect/releases/tag/0.27.0) |
 | WordPress.org slug/status | `rocsi-connector-for-nmkr`; stable 0.27.0, SVN r3788784 |
-| Final evidence-register commit | TBD |
-| PCR reference | [Prepared reviewer PCR](https://docs.google.com/document/d/1v8nzFpE9YVfNrSfW5xRp2LV6hbDOMJw3XYwMV7eHy8E/edit); submission pending |
-| PCV URL | [Prepared PCV](https://youtu.be/jVQOlkREmw0); Unlisted, link-accessible; submission pending |
-| Catalyst submission/reference | TBD |
+| Submitted evidence-register commit | `6a72077da1010d46f9be763585a4eb41f38ecc14` |
+| Final evidence-register commit | TBD — post-submission integration pending |
+| PCR reference | [Submitted reviewer PCR](https://docs.google.com/document/d/1v8nzFpE9YVfNrSfW5xRp2LV6hbDOMJw3XYwMV7eHy8E/edit); submitted 2026-12-28 13:26 UTC (captured receipt) |
+| PCV URL | [Submitted PCV](https://youtu.be/jVQOlkREmw0); Unlisted, link-accessible; submitted 2026-12-28 13:26 UTC (captured receipt) |
+| Catalyst submission/reference | [Catalyst Milestone 5](https://milestones.projectcatalyst.io/projects/1300195/milestones/5) — 2026-12-28 13:26 UTC (minute precision); captured receipt; awaiting reviewer decision |
 
 ## Achievement statement
 
-**Pre-submission evidence synthesis available:** see M5-EVD-010–012 and the dated reconciliation. The final achievement statement remains pending actual submission, terminal main seal and remaining evidence qualifications.
+**Submitted evidence synthesis available:** see M5-EVD-010–013. The PoA was submitted on 28 December 2026 at 13:26 UTC; external acceptance, the post-submission main seal, and remaining evidence qualifications are not resolved.
 
 When M5-10 is reached, replace this placeholder with a concise evidence-backed statement that:
 

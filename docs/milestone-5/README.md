@@ -4,7 +4,9 @@
 
 Milestone 5 is the project's final delivery stage: **Project Close-Out and Marketing**.
 
-**Status:** IN PROGRESS — WordPress.org 0.26.0 public; B1/B2/B3 merged and accepted on DEV, not yet publicly released (2026-11-06 checkpoint)
+**Status:** SUBMITTED — AWAITING CATALYST REVIEW (2026-12-28 13:26 UTC; captured portal receipt)
+
+Public stable release 0.27.0 includes B1–B3. See [M5-EVD-013](evidence-register.md#m5-evd-013--catalyst-final-milestone-submission) and [close-out](closeout.md) for the submitted evidence anchor, remaining qualifications and external review boundary. The 6 November checkpoint below is historical.
 
 This directory is a living Milestone 5 delivery workspace. Its presence does not mean the milestone, any work package, any adoption threshold, any WordPress.org submission, or any Catalyst close-out requirement has been completed.
 
