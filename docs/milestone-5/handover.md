@@ -15,7 +15,7 @@ Milestone 5 should consolidate and validate existing documentation rather than d
 - validation policy;
 - prior milestone security/testing/evidence documentation.
 
-The bounded release-specific review was performed on 2026-12-28 against public `main@6f50ed70b6e8c670479254cac6f64bf8c36177d1` and the published `0.27.0` source/package. Results and limitations are indexed as [`M5-EVD-009`](evidence-register.md#m5-evd-009--0.27.0-publication-provenance-and-bounded-release-handover-review). This review does not close the separate adoption, support, feedback, attendance, or final Catalyst submission gates.
+The bounded release-specific review was performed on 2026-12-28 against public `main@6f50ed70b6e8c670479254cac6f64bf8c36177d1` and the published `0.27.0` source/package. Results and limitations are indexed as [`M5-EVD-009`](evidence-register.md#m5-evd-009--0270-publication-provenance-and-bounded-release-handover-review). This review does not close the separate adoption, support, feedback, attendance, or final Catalyst submission gates.
 
 ## Final handover areas
 
