@@ -1,6 +1,6 @@
 # Milestone 5 evidence register
 
-**Status:** IN PROGRESS\
+**Status:** SUBMITTED — AWAITING CATALYST REVIEW\
 **Document type:** Evidence schema and canonical index
 
 Add evidence entries only after an actual event, measurement, review, submission, support interaction, release, validation, or other qualifying activity occurs. Planning and implementation foundations may be recorded, but they do not by themselves prove a contractual outcome.
@@ -261,6 +261,21 @@ The reports state that the contractual thresholds were reached on the basis of p
 
 **Issue disposition:** #164 and #165 remain open with reported outcomes and missing independent source corroboration documented; #166 remains open pending final main/evidence seal and bounded handover findings; #167 remains open pending actual Catalyst submission and acceptance-gate reconciliation. Independent PR #226 (runtime uninstall fix) and PR #234 (operational policies) are out of scope and unchanged. No issue is automatically closed. A new review/merge checkpoint must be distinguished from the released-source SHA. The terminal reconciliation commit and submission receipt must be captured after they actually exist.
 
+
+## Post-submission reconciliation — 2026-12-28
+
+### M5-EVD-013 — Catalyst final milestone submission
+
+- **Requirements:** M5-REQ-008, 009 (actual submission action; not external approval).
+- **Work package:** M5-09, M5-10.
+- **Source/platform:** operator-supplied screenshots of the Catalyst portal after submission, showing “Proof of Achievement created.”, the submitted content, “0 reviews submitted. Waiting for all reviewers to complete their task.” and “Submitted at: December 28, 2026 at 1:26 PM UTC”. No direct authenticated portal read was performed by the agent.
+- **Captured UTC:** 2026-12-28 13:26 UTC (portal minute precision; seconds not asserted).
+- **Relevant SHA/version:** submitted PoA links pin the evidence register and traceability to merged main `6a72077da1010d46f9be763585a4eb41f38ecc14`, tree `1b528947e87670b8acd77d844554b0484971ae82` (PR #236; terminal main CI [#52296458587](https://github.com/ROCSI-eu/WordPress-NMKR-Connect/actions/runs/52296458587) SUCCESS). Public release remains 0.27.0; this is a documentation anchor, not released code.
+- **Public/private class:** aggregate submission facts and public/link-accessible references only; original portal screenshots and PDF archive retained privately, with integrity checks, not committed to GitHub. PDF exports are post-submission archival snapshots of the linked Google Docs, not portal-native receipts.
+- **Public reference:** [Catalyst Milestone 5](https://milestones.projectcatalyst.io/projects/1300195/milestones/5); [Reviewer Index](https://docs.google.com/document/d/1cXq2QnAtBF-JvBZTlSNMt0wdnbQFSqeVmciMnuPRBZ0/edit), [Campaign evidence](https://docs.google.com/document/d/1ih8xmmNttN7J-tr3uiTpkUGqFmdP9rS8Ah5WckqP3eI/edit), [Handover evidence](https://docs.google.com/document/d/1EzOGY8yRStVl-rpbA8c3_ikSeAQrPfvfoRpHXLl3Ots/edit), [PCR](https://docs.google.com/document/d/1v8nzFpE9YVfNrSfW5xRp2LV6hbDOMJw3XYwMV7eHy8E/edit), [PCV](https://youtu.be/jVQOlkREmw0).
+- **Private corroboration:** YES — original operator-provided portal captures preserved; four report PDF snapshots and archive integrity checked. Drive metadata confirms anyone-with-link reader permissions for all four documents; video remains Unlisted, link-accessible without sign-in per M5-EVD-012.
+- **Status:** CAPTURED — actual submission evidenced by operator-supplied portal receipt screenshots; no independent authenticated portal read or reviewer decision.
+- **Limitations/non-claims:** the historical planned date of 30 December in the pre-submission record was superseded by the reporting and actual submission date of 28 December 2026. All M5-EVD-010 reported measurement qualifications, M5-EVD-009/011 bounded review and open findings, and M5-EVD-012 visibility-mode qualification remain. Catalyst acceptance of Unlisted, reviewer approval, payment, and independent source corroboration are not established. No new deployment, release, or WordPress.org publication. Issues #164–167 are not automatically closed; independent PRs #226/#234 remain out of scope. The final post-submission main/evidence seal can only be recorded after integration.
 
 ## Public/private evidence boundary
 
