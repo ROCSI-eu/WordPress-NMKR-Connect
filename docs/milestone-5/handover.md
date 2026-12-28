@@ -17,6 +17,8 @@ Milestone 5 should consolidate and validate existing documentation rather than d
 
 The bounded release-specific review was performed on 2026-12-28 against public `main@6f50ed70b6e8c670479254cac6f64bf8c36177d1` and the published `0.27.0` source/package. Results and limitations are indexed as [`M5-EVD-009`](evidence-register.md#m5-evd-009--0270-publication-provenance-and-bounded-release-handover-review). This review does not close the separate adoption, support, feedback, attendance, or final Catalyst submission gates.
 
+**Post-merge checkpoint (2026-12-28):** PR #235 is merged; main and CI provenance are captured in [M5-EVD-011](evidence-register.md#m5-evd-011--released-b1b3-and-merged-bounded-handover-review). This does not resolve the two documented findings or establish the terminal main seal. No new release or deployment is required for reporting.
+
 ## Final handover areas
 
 | Area | Expected final state | Status |

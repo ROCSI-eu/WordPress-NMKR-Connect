@@ -208,6 +208,60 @@ Each evidence record should include:
 - **Status:** VERIFIED
 - **Limitations/non-claims:** exact-release CI reports Public-safe checks, Dependency audits, and Synthetic security rendering as SUCCESS. The dependency audit script runs `npm audit` and `composer validate --strict`; Composer audit is intentionally skipped because `composer.lock` contains zero packages and the runtime has no Composer package dependency. STAGING upgrade `0.25.0 → 0.27.0` passed, but populated NFT browser acceptance was established on DEV, not STAGING. No Production/customer-site deployment or real NMKR synchronization is claimed. This record does not establish campaign-period downloads, active installations, webpage visits, event attendance, distinct-user feedback, early-adopter support, post-launch impact, PCR/PCV Catalyst submission, or Catalyst approval. The bounded handover review identified an uninstall-wording discrepancy between the FAQ and user guide and found no distinct security-reporting route in the reviewed public documentation; both remain open follow-ups. This is not a full M5-08 adoption close-out or final post-merge `main` provenance seal.
 
+### M5-EVD-010 — Reviewer reports and project-reported results
+
+- **Requirements:** M5-REQ-001–008, 012, 014, 016–018; reported outcome and report preparation only.
+- **Work package:** M5-05–M5-09
+- **Source/platform:** four Google Drive reviewer reports, reviewed 2026-12-28; project-reported aggregate data.
+- **Captured UTC:** 2026-12-28 (readback date; reported metrics dated separately).
+- **Relevant SHA/version:** public stable 0.27.0; historical T0/T1 retained.
+- **Public/private class:** aggregate and link-accessible reports only; no private case or participant records.
+- **Public reference:** the report links and dated qualifications in the pre-submission reconciliation below.
+- **Private corroboration:** NO — underlying final metric, attendance and individual support/feedback records were not independently checked in this reconciliation.
+- **Status:** CAPTURED — report contents and permissions read back; underlying reported outcomes not independently verified.
+- **Limitations/non-claims:** see detailed source/measurement limitations below; no synthetic counts or unsupported causality.
+
+### M5-EVD-011 — Released B1–B3 and merged bounded handover review
+
+- **Requirements:** M5-REQ-010, 011, 014, 015, 017, 018 (bounded implementation/decision evidence only).
+- **Work package:** M5-07, M5-08
+- **Source/platform:** GitHub merged PRs #221–223, #225 and #235, issues #216 and #224; M5-EVD-009.
+- **Captured UTC:** 2026-12-28
+- **Relevant SHA/version:** released 0.27.0 as in M5-EVD-009; main and PR #235 exact refs below.
+- **Public/private class:** public source and sanitized acceptance.
+- **Public reference:** PR and CI links in pre-submission reconciliation below.
+- **Private corroboration:** YES — previously recorded DEV acceptance and bounded STAGING acceptance; not rerun here.
+- **Status:** VERIFIED — merged change/release provenance and bounded previously recorded validation; no claim that aggregate feedback is independently verified.
+- **Limitations/non-claims:** no causality, no new deployment/release, and no completion claim for two open handover findings.
+
+### M5-EVD-012 — PCV link accessibility and report preparation
+
+- **Requirements:** M5-REQ-008, 009 (preparation/access only)
+- **Work package:** M5-09
+- **Source/platform:** Google Drive permission metadata and unauthenticated YouTube watch page.
+- **Captured UTC:** 2026-12-28
+- **Relevant SHA/version:** not applicable to video access.
+- **Public/private class:** link-accessible reviewer materials.
+- **Public reference:** report and PCV references below.
+- **Private corroboration:** NOT NEEDED for metadata/accessibility observation.
+- **Status:** VERIFIED — link accessibility and metadata only.
+- **Limitations/non-claims:** video Unlisted (not discoverable Public); Catalyst acceptance of this mode and actual submission/receipt remain unverified. No full audiovisual claim review performed in this check.
+
+## Pre-submission reconciliation — 2026-12-28
+
+The four reviewer reports ([Document 1](https://docs.google.com/document/d/1cXq2QnAtBF-JvBZTlSNMt0wdnbQFSqeVmciMnuPRBZ0/edit), [Document 2](https://docs.google.com/document/d/1ih8xmmNttN7J-tr3uiTpkUGqFmdP9rS8Ah5WckqP3eI/edit), [Document 3](https://docs.google.com/document/d/1EzOGY8yRStVl-rpbA8c3_ikSeAQrPfvfoRpHXLl3Ots/edit), [Document 4](https://docs.google.com/document/d/1v8nzFpE9YVfNrSfW5xRp2LV6hbDOMJw3XYwMV7eHy8E/edit)) were read back on 2026-12-28. Drive permission metadata shows anyone-with-link reader access for each report. They contain the same PCV URL and planned reporting/submission date of 2026-12-30; no submission receipt exists in the reviewed record. The [PCV](https://youtu.be/jVQOlkREmw0) page was accessible without authentication, titled “ROCSI Connector for NMKR — Project Catalyst Fund 13 | Project Close-Out”, duration 3:44, visibility **Unlisted**. This verifies link accessibility and metadata, not every video claim or Catalyst acceptance of the visibility mode.
+
+The reports state that the contractual thresholds were reached on the basis of project-reported outcomes. These results remain **reported, not independently verified**; this is not evidence of failure to achieve them. Preserve the historical T0/T1, campaign and release checkpoints without overwriting them or treating reported results as independent platform measurements. The public stable release remains 0.27.0; no new publication, deployment or release is needed for this reconciliation.
+
+- Campaign: X and LinkedIn launch records and additional captured actions (`M5-EVD-004`–`008`); remaining independent post-content, channel analytics and attendance records are unavailable in the reviewed package.
+- Adoption: reported at least 25 eligible combined WordPress.org/GitHub downloads (direct downloads excluded); more than 100 across all channels is supplementary. 16 distinct active installations reported on 18 December, including installations outside the WordPress.org counter. Reported 890 total visits and at least 250 qualifying Cloudflare Web Analytics Visits; not deduplicated people. Final channel breakdown/deduplication and analytics window/filter/export not independently corroborated. Historical 18 December GitHub asset counts for 0.25/0.26/0.27 are 0/0/1, not a count of unique users.
+- Community/support: reported 18 distinct participants including at least 10 at one event, six distinct actionable feedback users and nine support recipients. No independently checked attendance session records, deduplication, Q&A record, case-level resolution dates or individual mappings. Reported results dated 12 December except active installs above. Do not invent opaque case IDs for unverified cases.
+- Enhancement: qualitative intake #216 is not itself a qualifying detailed-user count; B1–B3 were merged in [#221](https://github.com/ROCSI-eu/WordPress-NMKR-Connect/pull/221), [#222](https://github.com/ROCSI-eu/WordPress-NMKR-Connect/pull/222), [#223](https://github.com/ROCSI-eu/WordPress-NMKR-Connect/pull/223) and released in 0.27.0 (#224, #225). DEV populated shortcode acceptance 10/10; STAGING empty-state upgrade acceptance, not populated acceptance. B4 conditional / B5 deferred. No causal adoption impact established.
+- Release and documentation: [PR #235](https://github.com/ROCSI-eu/WordPress-NMKR-Connect/pull/235) merged reviewed head `398acaaa6082b5478d83c4a59ef8da5f2e9658c5`; pre-reconciliation main `638c0344c6985dbcb74fd450a2452149f690b467`, tree `8df081102230f4cd402699a95ed10e6ffd0fbbcf`. CI [#52280959121](https://github.com/ROCSI-eu/WordPress-NMKR-Connect/actions/runs/52280959121) and [#52293073698](https://github.com/ROCSI-eu/WordPress-NMKR-Connect/actions/runs/52293073698) succeeded. `M5-EVD-009` remains bounded; FAQ uninstall wording and distinct private security-reporting route remain open. No new runtime or public distribution claims.
+
+**Issue disposition:** #164 and #165 remain open with reported outcomes and missing independent source corroboration documented; #166 remains open pending final main/evidence seal and bounded handover findings; #167 remains open pending actual Catalyst submission and acceptance-gate reconciliation. Independent PR #226 (runtime uninstall fix) and PR #234 (operational policies) are out of scope and unchanged. No issue is automatically closed. A new review/merge checkpoint must be distinguished from the released-source SHA. The terminal reconciliation commit and submission receipt must be captured after they actually exist.
+
+
 ## Public/private evidence boundary
 
 ### Suitable for the public repository

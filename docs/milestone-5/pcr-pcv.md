@@ -1,9 +1,11 @@
 # Project Completion Report and Project Close-out Video
 
-**Status:** NOT READY FOR FINAL DRAFT\
+**Status:** PREPARED — SUBMISSION PENDING\
 **Document type:** Close-out requirements/gates and eventual submission record
 
 Do not prepare a final PCR narrative or record the final PCV before the material Milestone 5 outcomes, final figures, release state, support/feedback results, post-launch adjustment disposition, and final repository provenance are known.
+
+**Current checkpoint (2026-12-28; pre-submission):** See [M5-EVD-010 through M5-EVD-012](evidence-register.md#m5-evd-010--reviewer-reports-and-project-reported-results). The four reviewer reports and PCV link are prepared; adoption/community/support thresholds are project-reported, not independently verified. Release 0.27.0 provenance and B1–B3 implementation are verified within their documented scope. Final terminal main seal, open handover findings, and Catalyst submission remain outstanding. Historical checkpoints below are retained as provenance, not current results.
 
 ## PCR planning checklist
 
@@ -56,16 +58,16 @@ Captions are recommended for accessibility/quality but should not be labelled ma
 
 ## Submission record
 
-Populate after actual submission:
+Prepared references and access checks are recorded; submission fields remain TBD until the actual submission.
 
 | Item | Value |
 | --- | --- |
-| PCR final/public reference | TBD |
+| PCR final/public reference | [Reviewer PCR](https://docs.google.com/document/d/1v8nzFpE9YVfNrSfW5xRp2LV6hbDOMJw3XYwMV7eHy8E/edit) — prepared, not submitted |
 | PCR submitted UTC | TBD |
-| PCV public URL | TBD |
+| PCV public URL | [YouTube](https://youtu.be/jVQOlkREmw0) — link-accessible, Unlisted, 3:44; mode acceptance pending |
 | PCV submitted UTC | TBD |
 | Catalyst submission/reference | TBD |
-| Reviewer-access check | TBD |
-| Evidence ID(s) | TBD |
+| Reviewer-access check | Drive anyone-with-link reader metadata and unauthenticated PCV watch page checked 2026-12-28 |
+| Evidence ID(s) | M5-EVD-010–012 (preparation only); actual submission evidence TBD |
 
 Catalyst submission is distinct from Catalyst approval. Record external assessment status separately in [closeout.md](closeout.md).
