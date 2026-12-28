@@ -14,7 +14,7 @@ The dedicated reviewer-facing synthesis lives in [proof-of-achievement.md](proof
 | Item | Target/disposition | Current state | Evidence |
 | --- | --- | --- | --- |
 | WordPress.org submission/publication | Approved, SVN-published, and publicly available as `ROCSI Connector for NMKR` 0.25.0 | COMPLETE | #111, #128 |
-| GitHub installable release | Public, exact provenance/checksum recorded | COMPLETE for first `0.25.0` formal release/provenance; current stable `0.26.0` GitHub Release published 2026-10-07, with release gate #200. Final close-out source/package provenance remains a separate M5-08 check | `M5-EVD-002`, #188, #200; [0.26.0](https://github.com/ROCSI-eu/WordPress-NMKR-Connect/releases/tag/0.26.0) |
+| GitHub/WordPress.org installable release | Public, exact provenance/checksum recorded | COMPLETE — public stable `0.27.0`; GitHub tag/release and WordPress.org SVN `3788784` verified; exact source/tree, package checksum, and 79/79 WordPress.org payload comparison recorded. Final post-merge `main` documentation/evidence seal remains separate | `M5-EVD-009`, #224, PR #225; [0.27.0](https://github.com/ROCSI-eu/WordPress-NMKR-Connect/releases/tag/0.27.0) |
 | Marketing channels | >=2 targeted channels launched | IN PROGRESS — two public platforms (X and LinkedIn), Oct 5 launch posts plus five Nov 2 public post references; three privately directed messages reported in aggregate. Nov 2 records are `CAPTURED` pending independent content/engagement checks; outcome measurements remain outstanding | `M5-EVD-004`, `M5-EVD-005`, `M5-EVD-006`, `M5-EVD-007` |
 | Downloads | >=25 combined under documented methodology | IN PROGRESS — T1 pre-campaign: WordPress.org cumulative `77`, GitHub installable asset `0`; campaign-period/final reconciliation pending | `M5-EVD-001`, `M5-EVD-002`, `M5-EVD-003` |
 | Active installations | >=10 under documented methodology | IN PROGRESS — T1 public WordPress.org bucket remains `Fewer than 10`; threshold not yet demonstrated | `M5-EVD-001`, `M5-EVD-003` |
@@ -25,7 +25,7 @@ The dedicated reviewer-facing synthesis lives in [proof-of-achievement.md](proof
 | Post-launch fix/minor adjustment | Genuine change documented, implemented, verified, and observed; or unresolved contingency truthfully handled | NOT STARTED | TBD |
 | Ongoing adoption monitoring | Checkpoints/final report present | IN PROGRESS — T0, post-T0 distribution, synchronized pre-campaign T1, Oct campaign launch and Nov 2 activity references recorded; no verified campaign-period Cloudflare/WordPress.org/download/active-install checkpoint or final report yet | `M5-EVD-001`–`M5-EVD-006` (actions are not metric readings) |
 | Feedback-driven prioritization | Traceable feedback-to-decision record | NOT STARTED | TBD |
-| Final public source/docs | Current, reviewed, public | IN PROGRESS — public 0.26.0 plugin release and documentation exist; final release-accurate M5-08 handover audit and final provenance seal remain | #200, [0.26.0](https://github.com/ROCSI-eu/WordPress-NMKR-Connect/releases/tag/0.26.0); final audit TBD |
+| Final public source/docs | Current, reviewed, public | IN PROGRESS — public 0.27.0 release provenance and bounded documentation review are verified (`M5-EVD-009`); the FAQ uninstall wording discrepancy, missing distinct security-reporting route, and final post-merge `main` SHA/tree/evidence-register seal remain open | `M5-EVD-009`, #224, PR #225; final seal pending |
 | PCR | Submitted and reviewer-accessible | IN PROGRESS — ROCSI Google Drive working draft prepared; final outcomes, reviewer access, and actual Catalyst submission are still pending | ROCSI reporting workspace (draft only); final evidence TBD |
 | PCV | Public and submitted/referenced | NOT STARTED — storyboard/production plan exists in ROCSI Drive; no final PCV production, public video link, or submission evidenced | ROCSI reporting workspace (planning only); final evidence TBD |
 
@@ -37,9 +37,9 @@ Populate only at close-out:
 | --- | --- |
 | Final `main` SHA | TBD |
 | Final tree | TBD |
-| Released plugin version/tag | TBD |
-| GitHub Release | TBD |
-| WordPress.org slug/status | TBD |
+| Released plugin version/tag | `0.27.0` — [Git tag](https://github.com/ROCSI-eu/WordPress-NMKR-Connect/tree/0.27.0) |
+| GitHub Release | [0.27.0](https://github.com/ROCSI-eu/WordPress-NMKR-Connect/releases/tag/0.27.0), published `2026-11-06T20:59:14Z` |
+| WordPress.org slug/status | `rocsi-connector-for-nmkr` — public stable `0.27.0`, SVN revision `3788784` |
 | Final evidence-register commit | TBD |
 | PCR reference | TBD |
 | PCV URL | TBD |
