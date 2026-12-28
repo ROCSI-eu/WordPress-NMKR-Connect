@@ -1,6 +1,6 @@
 # Maintenance and handover
 
-**Status:** IN PLANNING\
+**Status:** REVIEWED — BOUNDED; OPEN FINDINGS\
 **Document type:** Final handover completeness checklist
 
 Milestone 5 should consolidate and validate existing documentation rather than duplicate mature user/developer/security material unnecessarily.
@@ -29,7 +29,7 @@ The bounded release-specific review was performed on 2026-12-28 against public `
 | Release/build/package procedure | Reproducible process documented | VERIFIED — PASS |
 | WordPress.org maintenance | Submission/SVN/version/readme/assets process documented after actual workflow is known | VERIFIED — PASS; actual SVN publication workflow reconciled |
 | Dependency maintenance | Update/audit expectations documented | REVIEWED — PASS; Composer runtime dependency count is zero |
-| Support route | GitHub/WordPress.org/private escalation routes accurately stated | PARTIAL — public-safe escalation template exists; private escalation channel is not specified |
+| Support route | GitHub/WordPress.org/private escalation routes accurately stated | PARTIAL — public-safe escalation template exists; exact destination and private security escalation channel are not specified |
 | Known limitations | Final release limitations explicit | REVIEWED — PASS; bounded QA qualifications retained |
 | Security reporting | Existing route reviewed; add narrow guidance only if genuinely missing | OPEN — no distinct security-reporting route found in reviewed public documentation |
 | Public source provenance | Final SHA/tree/tag/release recorded | VERIFIED — PASS for release `0.27.0`; final post-merge `main` seal remains pending |
